@@ -1,0 +1,198 @@
+/* Formular: Equipment, Regionen, Zeit, Partnermodus und Skill. */
+.workout-form {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.form-section {
+  min-width: 0;
+  margin: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+  box-shadow: 0 3px 12px rgba(23, 37, 84, 0.03);
+}
+
+.form-section legend {
+  padding: 0 0.35rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.field-hint {
+  margin-bottom: 1rem;
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.equipment-grid,
+.time-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.check-card,
+.time-option {
+  position: relative;
+  display: flex;
+  min-height: 3.25rem;
+  align-items: center;
+  justify-content: center;
+  padding: 0.65rem;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  background: #fbfcfe;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 650;
+  cursor: pointer;
+  transition: border-color 150ms ease, background 150ms ease, color 150ms ease;
+}
+
+.check-card input,
+.time-option input,
+.chip input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.check-card:has(input:checked),
+.time-option:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+}
+
+.check-card:focus-within,
+.time-option:focus-within,
+.chip:focus-within {
+  outline: 3px solid rgba(37, 99, 235, 0.25);
+  outline-offset: 2px;
+}
+
+.chip-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.chip {
+  position: relative;
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fbfcfe;
+  font-size: 0.9rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.chip:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+
+.chip-all:has(input:checked) {
+  background: var(--ink);
+  border-color: var(--ink);
+}
+
+.switch-row,
+.check-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+}
+
+.switch-row > span {
+  display: grid;
+  gap: 0.2rem;
+}
+
+.switch-row small {
+  max-width: 42ch;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.switch-row input {
+  position: relative;
+  flex: 0 0 auto;
+  width: 3.25rem;
+  height: 1.85rem;
+  margin: 0;
+  appearance: none;
+  border-radius: 999px;
+  background: #cbd5e1;
+  cursor: pointer;
+  transition: background 150ms ease;
+}
+
+.switch-row input::after {
+  position: absolute;
+  top: 0.23rem;
+  left: 0.23rem;
+  width: 1.39rem;
+  height: 1.39rem;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(23, 37, 84, 0.25);
+  content: "";
+  transition: transform 150ms ease;
+}
+
+.switch-row input:checked {
+  background: var(--accent);
+}
+
+.switch-row input:checked::after {
+  transform: translateX(1.4rem);
+}
+
+.check-row {
+  justify-content: flex-start;
+  min-height: 2.75rem;
+  font-weight: 650;
+}
+
+.check-row input {
+  flex: 0 0 auto;
+  width: 1.35rem;
+  height: 1.35rem;
+  accent-color: var(--accent);
+}
+
+.select-label {
+  display: block;
+  margin: 1rem 0 0.35rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+select {
+  width: 100%;
+  min-height: 3.25rem;
+  padding: 0.65rem 2.5rem 0.65rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  background: #fbfcfe;
+  color: var(--ink);
+}
+
+select:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}

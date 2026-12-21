@@ -1,0 +1,52 @@
+/* Responsive Anpassungen und reduzierte Bewegung. */
+@media (min-width: 600px) {
+  .app-header {
+    padding: 1.5rem 1rem;
+  }
+
+  .intro {
+    padding: 2rem;
+  }
+
+  .form-section {
+    padding: 1.5rem;
+  }
+
+  .equipment-grid,
+  .time-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .pair-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .plan-block {
+    padding: 1.5rem;
+  }
+}
+
+@media (min-width: 800px) {
+  .workout-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .workout-form .primary-button {
+    grid-column: 1 / -1;
+  }
+
+  .form-section:nth-child(1),
+  .form-section:nth-child(2) {
+    grid-column: span 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

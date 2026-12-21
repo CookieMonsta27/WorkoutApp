@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#172554" />
+    <meta
+      name="description"
+      content="Erstelle einen Trainingsplan für dich und eine Trainingspartnerschaft – lokal im Browser und offline verfügbar."
+    />
+    <title>Workout-PWA für zwei</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="icon-192.png" type="image/png" />
+    <link rel="apple-touch-icon" href="icon-192.png" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/form.css" />
+    <link rel="stylesheet" href="css/plan.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <div class="update-banner" id="update-banner" hidden>
+      <span>Neue Version verfügbar.</span>
+      <button type="button" id="update-button">Jetzt aktualisieren</button>
+    </div>
+
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <div>
+          <p class="eyebrow">Für zwei</p>
+          <h1>Workout-PWA</h1>
+        </div>
+      </div>
+      <p class="header-note">Dein Plan. Dein Tempo.</p>
+    </header>
+
+    <main class="app-shell">
+      <section class="intro" aria-labelledby="intro-title">
+        <p class="eyebrow">Gemeinsam stärker</p>
+        <h2 id="intro-title">Dein Training, passend zu euch.</h2>
+        <p>Wähle Equipment, Körperregionen und Zeit. Die App erstellt daraus einen Plan – ganz ohne Konto.</p>
+      </section>
+
+      <form id="workout-form" class="workout-form">
+        <fieldset class="form-section">
+          <legend>1. Vorhandenes Equipment</legend>
+          <p class="field-hint">Körpergewicht ist immer verfügbar. Eine Übung wird nur angeboten, wenn alle benötigten Geräte ausgewählt sind.</p>
+          <div class="equipment-grid">
+            <label class="check-card"><input type="checkbox" name="equipment" value="rack" /><span>Rack</span></label>
+            <label class="check-card"><input type="checkbox" name="equipment" value="langhantel" /><span>Langhantel</span></label>
+            <label class="check-card"><input type="checkbox" name="equipment" value="kurzhanteln" /><span>Kurzhanteln</span></label>
+            <label class="check-card"><input type="checkbox" name="equipment" value="bank" /><span>Bank</span></label>
+            <label class="check-card"><input type="checkbox" name="equipment" value="klimmzugstange" /><span>Klimmzugstange</span></label>
+            <label class="check-card"><input type="checkbox" name="equipment" value="kabelzug" /><span>Kabelzug</span></label>
+            <label class="check-card"><input type="checkbox" name="equipment" value="dipbarren" /><span>Dipbarren</span></label>
+            <label class="check-card"><input type="checkbox" name="equipment" value="kettlebell" /><span>Kettlebell</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-section">
+          <legend>2. Körperregionen</legend>
+          <p class="field-hint">Mehrfachauswahl möglich.</p>
+          <div class="chip-grid">
+            <label class="chip chip-all"><input type="checkbox" id="region-all" checked /><span>Alles</span></label>
+            <label class="chip"><input type="checkbox" name="region" value="brust" checked /><span>Brust</span></label>
+            <label class="chip"><input type="checkbox" name="region" value="ruecken" checked /><span>Rücken</span></label>
+            <label class="chip"><input type="checkbox" name="region" value="schultern" checked /><span>Schultern</span></label>
+            <label class="chip"><input type="checkbox" name="region" value="arme" checked /><span>Arme</span></label>
+            <label class="chip"><input type="checkbox" name="region" value="beine" checked /><span>Beine</span></label>
+            <label class="chip"><input type="checkbox" name="region" value="core" checked /><span>Core</span></label>
+            <label class="chip"><input type="checkbox" name="region" value="ganzkoerper" checked /><span>Ganzkörper</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-section">
+          <legend>3. Verfügbare Zeit</legend>
+          <div class="time-grid">
+            <label class="time-option"><input type="radio" name="time" value="30" /><span>30 Min.</span></label>
+            <label class="time-option"><input type="radio" name="time" value="45" checked /><span>45 Min.</span></label>
+            <label class="time-option"><input type="radio" name="time" value="60" /><span>60 Min.</span></label>
+            <label class="time-option"><input type="radio" name="time" value="75" /><span>75 Min.</span></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="form-section">
+          <legend>4. Training zusammen</legend>
+          <label class="switch-row">
+            <span>
+              <strong>Zu zweit trainieren</strong>
+              <small>Übungen als Superset im Wechsel: A trainiert, B pausiert.</small>
+            </span>
+            <input type="checkbox" name="duo" role="switch" />
+          </label>
+        </fieldset>
+
+        <fieldset class="form-section">
+          <legend>5. Skill-Training</legend>
+          <label class="check-row">
+            <input type="checkbox" name="skillEnabled" />
+            <span>Skill-Training am Ende (10–15 Min.)</span>
+          </label>
+          <label class="select-label" for="skill">Skill auswählen</label>
+          <select id="skill" name="skill" disabled>
+            <option value="">Zuerst Skill-Training aktivieren</option>
+          </select>
+        </fieldset>
+
+        <button class="primary-button" type="submit">Plan erstellen</button>
+      </form>
+
+      <section class="empty-state" id="empty-state" aria-live="polite">
+        <span class="empty-icon" aria-hidden="true">✓</span>
+        <h2>Bereit für dein Training?</h2>
+        <p>Dein individueller Plan erscheint hier.</p>
+      </section>
+
+      <section class="plan-section" id="plan-section" aria-live="polite" hidden>
+        <div class="plan-actions">
+          <button class="secondary-button" type="button" id="new-plan-button">Neuen Plan würfeln</button>
+          <button class="secondary-button" type="button" id="share-plan-button">Link teilen</button>
+        </div>
+        <div id="plan-content"></div>
+      </section>
+
+      <noscript>
+        <p class="error-message">Bitte aktiviere JavaScript, um Trainingspläne zu erstellen.</p>
+      </noscript>
+    </main>
+
+    <footer class="app-footer">Lokal im Browser · offlinefähig nach dem ersten Laden</footer>
+  </body>
+</html>

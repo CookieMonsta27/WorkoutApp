@@ -1,0 +1,106 @@
+[
+  {
+    "id": "handstand",
+    "name": "Handstand",
+    "equipment": [],
+    "description": "Ziel: kontrolliert und stabil auf den Händen stehen. Baut Handgelenk-Kraft, Schulterstabilität und Körperspannung auf.",
+    "image": "",
+    "steps": [
+      {"text": "Handgelenk-Mobilisation", "min": 2, "description": "Im Vierfüßlerstand die Hände flach auflegen und das Gewicht sanft vor und zurück schieben. Danach Handgelenke in beide Richtungen kreisen.", "image": ""},
+      {"text": "Wandhandstand halten", "min": 4, "description": "Mit dem Bauch zur Wand hochgehen, Hände ca. 20 cm von der Wand. Arme gestreckt, Schultern aktiv nach oben drücken, Körper in einer Linie. 3 Versuche à 20-40 Sek.", "image": ""},
+      {"text": "Schulter-Taps im Wandhandstand", "min": 3, "description": "Im Wandhandstand abwechselnd eine Hand kurz lösen und die Schulter berühren. Gewicht bleibt über der stützenden Hand.", "image": ""},
+      {"text": "Freie Versuche", "min": 4, "description": "Vom Wandabstand aus kontrolliert hochkicken und die Balance suchen. Bei Kippen nach vorn mit den Fingern gegendrücken, nach hinten den Fuß abstellen oder abrollen. 5-8 Versuche.", "image": ""}
+    ]
+  },
+  {
+    "id": "muscle-up",
+    "name": "Muscle-up",
+    "equipment": ["klimmzugstange"],
+    "description": "Ziel: dynamisch über die Stange kommen. Kombiniert explosive Klimmzüge mit einer sauberen Transition in die Stütz.",
+    "image": "",
+    "steps": [
+      {"text": "Schulter-Aufwärmen & Scapula Pulls", "min": 2, "description": "Im Hang nur die Schulterblätter nach unten ziehen, ohne die Arme zu beugen. 2 x 8 Wiederholungen.", "image": ""},
+      {"text": "Explosive Klimmzüge", "min": 4, "description": "Klimmzug mit maximaler Geschwindigkeit, Stange bis zur Brust oder zum Bauchnabel ziehen. 4-5 Sätze mit 3-5 Wiederholungen.", "image": ""},
+      {"text": "Transition üben", "min": 4, "description": "Stange tief über der Brust, Ellbogen schnell nach vorn über die Stange bringen. Mit Sprung oder Negativ üben: oben in der Stütz starten und langsam in den Hang zurücksinken.", "image": ""},
+      {"text": "Straight-Bar-Dips", "min": 3, "description": "Aus dem Stütz an der Stange kontrolliert absenken und hochdrücken. Das ist der Endteil der Bewegung. 3 x 5-8 Wiederholungen.", "image": ""}
+    ]
+  },
+  {
+    "id": "pistol-squat",
+    "name": "Pistol Squat",
+    "equipment": [],
+    "description": "Ziel: tiefe Kniebeuge auf einem Bein. Trainiert Kraft, Beweglichkeit und Gleichgewicht.",
+    "image": "",
+    "steps": [
+      {"text": "Knöchel- und Hüftmobilität", "min": 3, "description": "Tiefe Hocke halten, Gewicht hin und her verlagern, Knie nach außen drücken. Danach Knöchel vor der Wand dehnen.", "image": ""},
+      {"text": "Box-Pistol", "min": 4, "description": "Auf einem Bein auf eine Bank oder einen Stuhl setzen und wieder aufstehen. Das freie Bein bleibt in der Luft. Mit der Zeit die Sitzfläche niedriger wählen. 3 x 5 pro Seite.", "image": ""},
+      {"text": "Negative Pistol", "min": 4, "description": "Auf einem Bein so langsam wie möglich bis ganz nach unten absenken (3-5 Sek.), unten beidbeinig wieder aufstehen. 3 x 3 pro Seite.", "image": ""},
+      {"text": "Pistol-Versuche", "min": 3, "description": "Volle Pistol ausprobieren, bei Bedarf an einer Stange oder Türklinke festhalten. Ferse bleibt am Boden.", "image": ""}
+    ]
+  },
+  {
+    "id": "l-sit",
+    "name": "L-Sit",
+    "equipment": [],
+    "description": "Ziel: im Stütz mit gestreckten Beinen parallel zum Boden halten. Trainiert Core, Hüftbeuger und Trizeps.",
+    "image": "",
+    "steps": [
+      {"text": "Handgelenk & Schultern aufwärmen", "min": 2, "description": "Handgelenke kreisen und dehnen, Schulterkreisen. Hände flach aufstützen und Schultern aktiv nach unten drücken.", "image": ""},
+      {"text": "Kompression im Sitzen", "min": 3, "description": "Im Langsitz die Hände neben die Hüfte stellen, Beine gestreckt anheben (nur wenige cm). So lange wie möglich halten. 4 x 10-15 Sek.", "image": ""},
+      {"text": "Tuck-L-Sit", "min": 4, "description": "Im Stütz auf zwei Barren, Parallettes oder Stühlen Knie zur Brust ziehen und Gesäß vom Boden lösen. Schultern bleiben aktiv unten. 4 x 10-20 Sek.", "image": ""},
+      {"text": "L-Sit-Versuche", "min": 3, "description": "Ein Bein gestreckt, das andere angezogen. Dann beide Beine strecken, sobald möglich. Kurze Haltezeiten mit sauberer Form.", "image": ""}
+    ]
+  },
+  {
+    "id": "front-lever",
+    "name": "Front Lever",
+    "equipment": ["klimmzugstange"],
+    "description": "Ziel: waagerecht am Stangenhang halten. Verlangt enorme Rücken- und Rumpfkraft.",
+    "image": "",
+    "steps": [
+      {"text": "Aktiver Hang", "min": 2, "description": "Im Hang die Schulterblätter nach unten ziehen und Körper leicht hohl halten. 3 x 15-20 Sek.", "image": ""},
+      {"text": "Tuck Front Lever", "min": 4, "description": "Knie eng an die Brust, Hüfte auf Schulterhöhe heben, Arme gestreckt. Rücken gerade. 4 x 8-12 Sek.", "image": ""},
+      {"text": "Advanced Tuck oder Negative", "min": 4, "description": "Rücken flach, Hüfte öffnen. Oder aus dem Hang langsam in die waagerechte Position absenken. 3-4 Wiederholungen.", "image": ""},
+      {"text": "Rows im Tuck", "min": 3, "description": "Aus dem Tuck-Front-Lever Ellbogen beugen und den Körper zur Stange ziehen. 3 x 4-6.", "image": ""}
+    ]
+  },
+  {
+    "id": "planche",
+    "name": "Planche",
+    "equipment": [],
+    "description": "Ziel: waagerechter Stütz ohne Bodenkontakt der Füße. Baut Schulter-, Handgelenk- und Rumpfkraft auf.",
+    "image": "",
+    "steps": [
+      {"text": "Handgelenk-Vorbereitung", "min": 2, "description": "Handgelenke ausgiebig kreisen, mobilisieren und in alle Richtungen dehnen. Planche belastet die Gelenke stark.", "image": ""},
+      {"text": "Planche Lean", "min": 4, "description": "Liegestützposition, Hände zeigen leicht nach außen. Körper nach vorn lehnen, bis die Schultern deutlich vor den Händen sind. Arme gestreckt, Rücken rund und aktiv. 4 x 10-20 Sek.", "image": ""},
+      {"text": "Tuck Planche", "min": 4, "description": "Aus dem Lean die Füße vom Boden lösen, Knie an die Brust. Hüfte tief, Schultern vorn. 4 x 5-10 Sek.", "image": ""},
+      {"text": "Pseudo-Planche-Liegestütze", "min": 3, "description": "Liegestütze mit Händen auf Hüfthöhe und stark nach vorn geneigtem Körper. 3 x 5-8 Wiederholungen.", "image": ""}
+    ]
+  },
+  {
+    "id": "klimmzug-technik",
+    "name": "Klimmzug-Technik",
+    "equipment": ["klimmzugstange"],
+    "description": "Ziel: saubere, kontrollierte Klimmzüge mit voller Bewegungsweite. Perfekt, um Wiederholungszahlen zu steigern.",
+    "image": "",
+    "steps": [
+      {"text": "Scapula Pulls", "min": 3, "description": "Im Hang nur die Schulterblätter nach unten ziehen, Arme bleiben gestreckt. Das aktiviert den Rücken, bevor der Zug beginnt. 3 x 8-10.", "image": ""},
+      {"text": "Negative Klimmzüge", "min": 4, "description": "Mit Sprung oder Stuhl oben starten, 4-6 Sekunden langsam absenken bis zum gestreckten Arm. 4 x 3-5.", "image": ""},
+      {"text": "Klimmzüge mit Pause", "min": 4, "description": "Klimmzug, oben 2 Sek. mit dem Kinn über der Stange halten, kontrolliert absenken. 3-4 Sätze, so viele saubere Wiederholungen wie möglich.", "image": ""},
+      {"text": "Totes Hängen", "min": 2, "description": "Passiv hängen, Schultern entspannt, Griffkraft stärken und die Schultern dehnen. 2 x 30-45 Sek.", "image": ""}
+    ]
+  },
+  {
+    "id": "mobility",
+    "name": "Mobility / Beweglichkeit",
+    "equipment": [],
+    "description": "Ziel: beweglicher werden und nach dem Training runterfahren. Fokus auf Hüfte, Brustwirbelsäule, Schultern und Beinrückseite.",
+    "image": "",
+    "steps": [
+      {"text": "Hüftöffner", "min": 3, "description": "Tiefe Hocke halten, Ellbogen drücken die Knie nach außen. Danach tiefer Ausfallschritt mit Hüfte nach vorn. Je Seite 30-45 Sek.", "image": ""},
+      {"text": "Brustwirbelsäule", "min": 3, "description": "Vierfüßlerstand, eine Hand hinter den Kopf, Ellbogen zur Decke aufdrehen. 8-10 Wiederholungen pro Seite.", "image": ""},
+      {"text": "Schultermobilität", "min": 3, "description": "Arme über dem Kopf, an einer Stange oder Wand dehnen. Dazu Arm-Kreise und Schulterkreisen. Ruhig atmen.", "image": ""},
+      {"text": "Beinrückseite und Waden", "min": 3, "description": "Im Sitzen mit gestrecktem Bein nach vorn beugen, danach Wadendehnung an der Wand. Je Seite 30-45 Sek.", "image": ""}
+    ]
+  }
+]

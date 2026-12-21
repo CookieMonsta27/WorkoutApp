@@ -1,0 +1,262 @@
+/* Trainingsplan: Übersicht, Übungen, Paare und Skill-Schritte. */
+.plan-section {
+  margin-top: 1rem;
+}
+
+.plan-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.plan-actions button {
+  flex: 1 1 12rem;
+}
+
+.plan-overview {
+  margin-bottom: 1rem;
+  padding: 1.25rem;
+  border-radius: 1rem;
+  background: var(--ink);
+  color: #fff;
+}
+
+.plan-overview h2 {
+  margin-bottom: 0.25rem;
+  font-size: 1.45rem;
+}
+
+.plan-overview p {
+  margin-bottom: 0;
+  color: #d5def5;
+}
+
+.plan-block {
+  margin-top: 1rem;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+}
+
+.plan-block > h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.plan-block > h3 span {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.warmup-list {
+  display: grid;
+  gap: 0.65rem;
+  margin: 0;
+  padding-left: 1.35rem;
+  color: var(--muted);
+}
+
+.warmup-list li::marker {
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.notice {
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.65rem;
+  background: var(--warning-bg);
+  color: var(--warning);
+  font-size: 0.88rem;
+}
+
+.exercise-list,
+.pair-list,
+.skill-steps {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.pair {
+  padding: 0.85rem;
+  border: 1px solid #c9d8f5;
+  border-radius: 0.85rem;
+  background: #f7faff;
+}
+
+.pair > h4 {
+  margin-bottom: 0.75rem;
+  color: var(--accent-dark);
+  font-size: 0.95rem;
+}
+
+.pair-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.partner-note {
+  margin: 0.75rem 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-align: center;
+}
+
+.exercise-card {
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.85rem;
+  background: #fff;
+}
+
+.exercise-card h4,
+.exercise-card h5 {
+  margin-bottom: 0.25rem;
+  font-size: 1.05rem;
+}
+
+.exercise-topline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.type-badge {
+  flex: 0 0 auto;
+  padding: 0.2rem 0.5rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 0.68rem;
+  font-weight: 800;
+}
+
+.exercise-meta {
+  margin-bottom: 0.75rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.exercise-meta strong {
+  color: var(--ink);
+}
+
+.exercise-image,
+.skill-image {
+  display: block;
+  width: 100%;
+  max-height: 18rem;
+  margin: 0.75rem 0;
+  border-radius: 0.65rem;
+  object-fit: cover;
+}
+
+.set-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.75rem;
+}
+
+.set-checks label {
+  display: inline-flex;
+  min-height: 2.5rem;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.set-checks input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--accent);
+}
+
+.set-checks input:checked + span {
+  color: var(--success);
+  text-decoration: line-through;
+}
+
+.rest-note {
+  margin-bottom: 0.65rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+details {
+  border-top: 1px solid var(--line);
+  padding-top: 0.65rem;
+}
+
+summary {
+  min-height: 2.5rem;
+  color: var(--accent-dark);
+  font-size: 0.88rem;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+details p {
+  margin: 0.35rem 0 0.25rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.skill-intro {
+  color: var(--muted);
+}
+
+.skill-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: skill-step;
+}
+
+.skill-steps > li {
+  position: relative;
+  padding: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.85rem;
+  counter-increment: skill-step;
+}
+
+.skill-step-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+}
+
+.skill-step-heading h4 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.skill-step-heading h4::before {
+  margin-right: 0.4rem;
+  color: var(--accent);
+  content: counter(skill-step) ".";
+}
+
+.skill-step-heading span {
+  flex: 0 0 auto;
+  color: var(--accent-dark);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
