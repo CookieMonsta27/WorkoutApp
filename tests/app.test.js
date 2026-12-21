@@ -5,8 +5,13 @@ import { DEFAULT_SETTINGS, EQUIPMENT, REGIONS } from "../js/config.js";
 import { createRandom, getAvailableSkills } from "../js/utils.js";
 import { generatePlan } from "../js/generator.js";
 import { createShareUrl } from "../js/share.js";
+import { renderPlan } from "../js/render.js";
+import { getNextTabIndex, setupTabs } from "../js/tabs.js";
 
-const exercises = JSON.parse(readFileSync(new URL("../exercises.json", import.meta.url), "utf8"));
+const exerciseIndex = JSON.parse(readFileSync(new URL("../exercises.json", import.meta.url), "utf8"));
+const exercises = exerciseIndex.files.flatMap((file) =>
+  JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url), "utf8")),
+);
 const skills = JSON.parse(readFileSync(new URL("../skills.json", import.meta.url), "utf8"));
 const allEquipment = [...EQUIPMENT];
 
@@ -17,6 +22,26 @@ function settings(overrides = {}) {
 function plan(overrides = {}, seed = "test-seed") {
   return generatePlan(exercises, skills, settings(overrides), createRandom(seed));
 }
+
+test("Regionsdateien enthalten alle Übungen genau einmal", () => {
+  assert.equal(exercises.length, 53);
+  assert.equal(new Set(exercises.map((exercise) => exercise.id)).size, exercises.length);
+  assert.ok(REGIONS.every((region) => exercises.some((exercise) => exercise.region === region)));
+});
+
+test("Plan-Components rendern Paare, Übungen und Skill-Block", () => {
+  const result = plan({
+    equipment: allEquipment,
+    time: 60,
+    duo: true,
+    skillEnabled: true,
+    skill: "handstand",
+  });
+  const html = renderPlan(result);
+  assert.match(html, /class="pair"/);
+  assert.match(html, /class="exercise-card"/);
+  assert.match(html, /Skill-Training/);
+});
 
 test("Körpergewicht und eine Region füllen einen Plan", () => {
   const result = plan({ equipment: [], regions: ["brust"], time: 30 });
@@ -80,4 +105,55 @@ test("Teillinks enthalten auch leere Equipment- und Skill-Auswahlen", () => {
 test("Ohne Region wird ein verständlicher Fehler zurückgegeben", () => {
   const result = plan({ regions: [] });
   assert.match(result.error, /mindestens eine Körperregion/);
+});
+
+test("Tab-Navigation unterstützt Pfeiltasten, Home und End", () => {
+  assert.equal(getNextTabIndex("ArrowRight", 0, 2), 1);
+  assert.equal(getNextTabIndex("ArrowRight", 1, 2), 0);
+  assert.equal(getNextTabIndex("ArrowLeft", 0, 2), 1);
+  assert.equal(getNextTabIndex("Home", 1, 2), 0);
+  assert.equal(getNextTabIndex("End", 0, 2), 1);
+  assert.equal(getNextTabIndex("Enter", 0, 2), null);
+});
+
+test("Tabs blenden die Panels um und aktualisieren den ARIA-Zustand", () => {
+  function element() {
+    return {
+      hidden: false,
+      tabIndex: 0,
+      attributes: {},
+      listeners: {},
+      setAttribute(name, value) { this.attributes[name] = value; },
+      addEventListener(type, listener) { this.listeners[type] = listener; },
+      focus() { this.focused = true; },
+      scrollIntoView(options) { this.scrollOptions = options; },
+    };
+  }
+
+  const dom = {
+    createTab: element(),
+    planTab: element(),
+    createPanel: element(),
+    planPanel: element(),
+    tabList: element(),
+  };
+  setupTabs(dom);
+
+  assert.equal(dom.createPanel.hidden, false);
+  assert.equal(dom.planPanel.hidden, true);
+  dom.planTab.listeners.click();
+  assert.equal(dom.createPanel.hidden, true);
+  assert.equal(dom.planPanel.hidden, false);
+  assert.equal(dom.createTab.attributes["aria-selected"], "false");
+  assert.equal(dom.planTab.attributes["aria-selected"], "true");
+  assert.equal(dom.createTab.tabIndex, -1);
+  assert.equal(dom.planTab.tabIndex, 0);
+  assert.equal(dom.planTab.focused, undefined);
+  assert.equal(dom.tabList.scrollOptions.block, "start");
+
+  let prevented = false;
+  dom.createTab.listeners.keydown({ key: "ArrowRight", preventDefault() { prevented = true; } });
+  assert.equal(prevented, true);
+  assert.equal(dom.planTab.focused, true);
+  assert.equal(dom.planPanel.hidden, false);
 });

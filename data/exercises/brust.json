@@ -1,0 +1,107 @@
+[
+  {
+    "id": "liegestuetze",
+    "name": "Liegestütze",
+    "region": "brust",
+    "equipment": [],
+    "type": "compound",
+    "sets": 3,
+    "reps": "10-15",
+    "description": "Hände etwas breiter als schulterbreit, Körper bildet eine gerade Linie von Kopf bis Ferse. Brust kontrolliert zum Boden senken, Ellbogen ca. 45° vom Körper weg, dann explosiv hochdrücken.",
+    "image": ""
+  },
+  {
+    "id": "liegestuetze-erhoeht",
+    "name": "Liegestütze mit erhöhten Füßen",
+    "region": "brust",
+    "equipment": [],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "Füße auf einem Stuhl oder einer Kante ablegen, Hände am Boden. Körper bleibt gerade, Brust zum Boden senken und wieder hochdrücken. Betont die obere Brust und die Schultern.",
+    "image": ""
+  },
+  {
+    "id": "bankdruecken",
+    "name": "Bankdrücken",
+    "region": "brust",
+    "equipment": [
+      "rack",
+      "langhantel",
+      "bank"
+    ],
+    "type": "compound",
+    "sets": 4,
+    "reps": "6-8",
+    "description": "Flach auf die Bank legen, Schulterblätter zusammenziehen, Füße fest am Boden. Stange kontrolliert zur Brustmitte senken, Ellbogen ca. 45°, dann kraftvoll nach oben drücken. Partner sichert ab.",
+    "image": ""
+  },
+  {
+    "id": "schraegbank-kh",
+    "name": "Schrägbankdrücken mit Kurzhanteln",
+    "region": "brust",
+    "equipment": [
+      "kurzhanteln",
+      "bank"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "Bank auf ca. 30° stellen. Hanteln auf Brusthöhe halten, kontrolliert nach oben drücken, oben leicht zusammenführen. Langsam wieder absenken, bis die Ellbogen knapp unter Schulterhöhe sind.",
+    "image": ""
+  },
+  {
+    "id": "kh-bankdruecken",
+    "name": "Kurzhantel-Bankdrücken",
+    "region": "brust",
+    "equipment": [
+      "kurzhanteln",
+      "bank"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "Flach auf der Bank liegen, Hanteln auf Brusthöhe. Nach oben drücken, bis die Arme fast gestreckt sind, und kontrolliert wieder absenken. Die größere Bewegungsfreiheit dehnt die Brust stärker als die Langhantel.",
+    "image": ""
+  },
+  {
+    "id": "dips-brust",
+    "name": "Dips (Brust)",
+    "region": "brust",
+    "equipment": [
+      "dipbarren"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "6-12",
+    "description": "Auf den Barren abstützen, Oberkörper leicht nach vorn lehnen, Beine gekreuzt. Kontrolliert absenken, bis die Oberarme etwa parallel zum Boden sind, dann hochdrücken.",
+    "image": ""
+  },
+  {
+    "id": "kh-fliegende",
+    "name": "Fliegende mit Kurzhanteln",
+    "region": "brust",
+    "equipment": [
+      "kurzhanteln",
+      "bank"
+    ],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "10-15",
+    "description": "Flach auf der Bank, Hanteln über der Brust mit leicht gebeugten Ellbogen. Arme in einem weiten Bogen seitlich absenken, bis du eine Dehnung in der Brust spürst, dann Bogen zurück nach oben.",
+    "image": ""
+  },
+  {
+    "id": "kabel-fliegende",
+    "name": "Kabelzug-Fliegende",
+    "region": "brust",
+    "equipment": [
+      "kabelzug"
+    ],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "12-15",
+    "description": "Zwei Griffe auf Schulterhöhe oder höher, ein Schritt nach vorn. Arme leicht gebeugt, Griffe in einem Bogen vor der Brust zusammenführen, kurz halten und kontrolliert zurück.",
+    "image": ""
+  }
+]

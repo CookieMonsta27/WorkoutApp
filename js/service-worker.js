@@ -11,7 +11,7 @@ export function setupServiceWorker(dom) {
     }
   });
 
-  window.addEventListener("load", () => {
+  function register() {
     navigator.serviceWorker.register("sw.js").then((registration) => {
       if (registration.waiting) {
         dom.waitingWorker = registration.waiting;
@@ -31,5 +31,9 @@ export function setupServiceWorker(dom) {
     }).catch(() => {
       // Die App funktioniert auch ohne Service Worker weiter.
     });
-  });
+  }
+
+  // Durch das asynchrone Laden der Components kann load bereits vorbei sein.
+  if (document.readyState === "complete") register();
+  else window.addEventListener("load", register, { once: true });
 }

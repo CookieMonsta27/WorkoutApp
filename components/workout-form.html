@@ -1,0 +1,67 @@
+<form id="workout-form" class="workout-form">
+  <p id="form-error" class="error-message" role="alert" hidden></p>
+  <fieldset class="form-section">
+    <legend>1. Vorhandenes Equipment</legend>
+    <p class="field-hint">Körpergewicht ist immer verfügbar. Eine Übung wird nur angeboten, wenn alle benötigten Geräte ausgewählt sind.</p>
+    <div class="equipment-grid">
+      <label class="check-card"><input type="checkbox" name="equipment" value="rack" /><span>Rack</span></label>
+      <label class="check-card"><input type="checkbox" name="equipment" value="langhantel" /><span>Langhantel</span></label>
+      <label class="check-card"><input type="checkbox" name="equipment" value="kurzhanteln" /><span>Kurzhanteln</span></label>
+      <label class="check-card"><input type="checkbox" name="equipment" value="bank" /><span>Bank</span></label>
+      <label class="check-card"><input type="checkbox" name="equipment" value="klimmzugstange" /><span>Klimmzugstange</span></label>
+      <label class="check-card"><input type="checkbox" name="equipment" value="kabelzug" /><span>Kabelzug</span></label>
+      <label class="check-card"><input type="checkbox" name="equipment" value="dipbarren" /><span>Dipbarren</span></label>
+      <label class="check-card"><input type="checkbox" name="equipment" value="kettlebell" /><span>Kettlebell</span></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="form-section">
+    <legend>2. Körperregionen</legend>
+    <p class="field-hint">Mehrfachauswahl möglich.</p>
+    <div class="chip-grid">
+      <label class="chip chip-all"><input type="checkbox" id="region-all" checked /><span>Alles</span></label>
+      <label class="chip"><input type="checkbox" name="region" value="brust" checked /><span>Brust</span></label>
+      <label class="chip"><input type="checkbox" name="region" value="ruecken" checked /><span>Rücken</span></label>
+      <label class="chip"><input type="checkbox" name="region" value="schultern" checked /><span>Schultern</span></label>
+      <label class="chip"><input type="checkbox" name="region" value="arme" checked /><span>Arme</span></label>
+      <label class="chip"><input type="checkbox" name="region" value="beine" checked /><span>Beine</span></label>
+      <label class="chip"><input type="checkbox" name="region" value="core" checked /><span>Core</span></label>
+      <label class="chip"><input type="checkbox" name="region" value="ganzkoerper" checked /><span>Ganzkörper</span></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="form-section">
+    <legend>3. Verfügbare Zeit</legend>
+    <div class="time-grid">
+      <label class="time-option"><input type="radio" name="time" value="30" /><span>30 Min.</span></label>
+      <label class="time-option"><input type="radio" name="time" value="45" checked /><span>45 Min.</span></label>
+      <label class="time-option"><input type="radio" name="time" value="60" /><span>60 Min.</span></label>
+      <label class="time-option"><input type="radio" name="time" value="75" /><span>75 Min.</span></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="form-section">
+    <legend>4. Training zusammen</legend>
+    <label class="switch-row">
+      <span>
+        <strong>Zu zweit trainieren</strong>
+        <small>Übungen als Superset im Wechsel: A trainiert, B pausiert.</small>
+      </span>
+      <input type="checkbox" name="duo" role="switch" />
+    </label>
+  </fieldset>
+
+  <fieldset class="form-section">
+    <legend>5. Skill-Training</legend>
+    <label class="check-row">
+      <input type="checkbox" name="skillEnabled" />
+      <span>Skill-Training am Ende (10–15 Min.)</span>
+    </label>
+    <label class="select-label" for="skill">Skill auswählen</label>
+    <select id="skill" name="skill" disabled>
+      <option value="">Zuerst Skill-Training aktivieren</option>
+    </select>
+  </fieldset>
+
+  <button class="primary-button" type="submit">Plan erstellen</button>
+</form>

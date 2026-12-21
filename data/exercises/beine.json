@@ -1,0 +1,126 @@
+[
+  {
+    "id": "air-squat",
+    "name": "Kniebeuge (Körpergewicht)",
+    "region": "beine",
+    "equipment": [],
+    "type": "compound",
+    "sets": 3,
+    "reps": "15-20",
+    "description": "Füße schulterbreit, Brust aufrecht. Hüfte nach hinten und unten schieben, bis die Oberschenkel parallel zum Boden sind, Knie zeigen über die Zehen. Kraftvoll aufstehen.",
+    "image": ""
+  },
+  {
+    "id": "ausfallschritte",
+    "name": "Ausfallschritte",
+    "region": "beine",
+    "equipment": [],
+    "type": "compound",
+    "sets": 3,
+    "reps": "10-12 pro Seite",
+    "description": "Großer Schritt nach vorn, hinteres Knie senkt sich Richtung Boden, vorderes Knie bleibt über dem Fuß. Mit dem vorderen Bein zurück in den Stand drücken.",
+    "image": ""
+  },
+  {
+    "id": "glute-bridge",
+    "name": "Glute Bridge",
+    "region": "beine",
+    "equipment": [],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "12-20",
+    "description": "Rückenlage, Füße aufgestellt. Hüfte nach oben drücken, bis Schultern, Hüfte und Knie eine Linie bilden. Oben Gesäß fest anspannen und kontrolliert absenken.",
+    "image": ""
+  },
+  {
+    "id": "wadenheben",
+    "name": "Wadenheben",
+    "region": "beine",
+    "equipment": [],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "15-25",
+    "description": "Aufrecht stehen, idealerweise auf einer Kante. Auf die Zehenspitzen hochdrücken, oben kurz halten und langsam wieder absenken, bis du eine Dehnung spürst.",
+    "image": ""
+  },
+  {
+    "id": "kniebeuge",
+    "name": "Kniebeuge mit der Langhantel",
+    "region": "beine",
+    "equipment": [
+      "rack",
+      "langhantel"
+    ],
+    "type": "compound",
+    "sets": 4,
+    "reps": "6-8",
+    "description": "Stange auf dem oberen Rücken, Füße schulterbreit. Hüfte nach hinten und unten schieben, Knie zeigen in Richtung der Zehen. Mindestens bis Oberschenkel parallel, dann kräftig aufstehen. Rücken gerade, Blick nach vorn.",
+    "image": ""
+  },
+  {
+    "id": "rdl",
+    "name": "Rumänisches Kreuzheben",
+    "region": "beine",
+    "equipment": [
+      "langhantel"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-10",
+    "description": "Stange vor den Oberschenkeln, Knie leicht gebeugt. Hüfte weit nach hinten schieben und die Stange eng am Bein bis unter das Knie absenken, Rücken gerade. Mit der Hüfte wieder aufrichten.",
+    "image": ""
+  },
+  {
+    "id": "goblet-squat",
+    "name": "Goblet Squat",
+    "region": "beine",
+    "equipment": [
+      "kurzhanteln"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "10-12",
+    "description": "Eine Hantel senkrecht vor der Brust halten. Tief in die Kniebeuge, Ellbogen zwischen die Knie, Brust aufrecht. Wieder hochdrücken.",
+    "image": ""
+  },
+  {
+    "id": "kh-ausfallschritte",
+    "name": "Ausfallschritte mit Kurzhanteln",
+    "region": "beine",
+    "equipment": [
+      "kurzhanteln"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-12 pro Seite",
+    "description": "In jeder Hand eine Hantel. Großer Schritt nach vorn, hinteres Knie senkt sich Richtung Boden, Oberkörper aufrecht. Mit dem vorderen Bein zurückdrücken.",
+    "image": ""
+  },
+  {
+    "id": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "region": "beine",
+    "equipment": [
+      "bank"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-12 pro Seite",
+    "description": "Hinteren Fuß auf der Bank ablegen, vorderen Fuß ca. einen großen Schritt entfernt. Senkrecht nach unten beugen, bis der Oberschenkel parallel ist, dann hochdrücken. Mit Hanteln steigerbar.",
+    "image": ""
+  },
+  {
+    "id": "hip-thrust",
+    "name": "Hip Thrust",
+    "region": "beine",
+    "equipment": [
+      "langhantel",
+      "bank"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "Oberer Rücken an der Bank, Stange auf der Hüfte (Polster empfohlen). Hüfte kräftig nach oben drücken, bis der Körper eine Linie bildet, oben Gesäß anspannen. Kontrolliert absenken.",
+    "image": ""
+  }
+]

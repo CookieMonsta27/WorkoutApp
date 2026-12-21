@@ -1,78 +1,9 @@
 import { escapeHtml } from "./utils.js";
-
-function renderImage(image, className, alt) {
-  if (!image) return "";
-  return `<img class="${className}" src="${escapeHtml(image)}" alt="${escapeHtml(alt)}" loading="lazy" />`;
-}
+import { renderExercise, renderPair } from "./components/exercise.js";
+import { renderSkill } from "./components/skill.js";
 
 export function renderPlanError(message) {
   return `<p class="error-message" role="alert">${escapeHtml(message)}</p>`;
-}
-
-function renderExercise(exercise, headingTag, duoMode) {
-  const sets = Math.max(0, Number(exercise.sets) || 0);
-  const setChecks = Array.from({ length: sets }, (_, index) => `
-    <label>
-      <input type="checkbox" />
-      <span>Satz ${index + 1}</span>
-    </label>
-  `).join("");
-  const rest = exercise.type === "compound" ? "90–120 Sek." : "45–60 Sek.";
-
-  return `
-    <article class="exercise-card">
-      <div class="exercise-topline">
-        <${headingTag}>${escapeHtml(exercise.name)}</${headingTag}>
-        <span class="type-badge">${exercise.type === "compound" ? "Grundübung" : "Isolation"}</span>
-      </div>
-      <p class="exercise-meta"><strong>${sets} × ${escapeHtml(exercise.reps)}</strong></p>
-      ${renderImage(exercise.image, "exercise-image", exercise.name)}
-      <div class="set-checks" aria-label="Sätze abhaken">${setChecks}</div>
-      ${duoMode ? "" : `<p class="rest-note">Pause: ${rest}</p>`}
-      <details>
-        <summary>Anleitung</summary>
-        <p>${escapeHtml(exercise.description)}</p>
-      </details>
-    </article>
-  `;
-}
-
-function renderPair(pair) {
-  const names = pair.exercises.map((exercise) => exercise.name).join(" / ");
-  return `
-    <section class="pair">
-      <h4>Paar ${pair.number}: ${escapeHtml(names)}</h4>
-      <div class="pair-grid">
-        ${pair.exercises.map((exercise) => renderExercise(exercise, "h5", true)).join("")}
-      </div>
-      <p class="partner-note">A trainiert, B pausiert – dann tauschen.</p>
-    </section>
-  `;
-}
-
-function renderSkill(skill, skillTime) {
-  const steps = skill.steps.map((step) => `
-    <li>
-      <div class="skill-step-heading">
-        <h4>${escapeHtml(step.text)}</h4>
-        <span>${escapeHtml(step.min)} Min.</span>
-      </div>
-      ${renderImage(step.image, "skill-image", step.text)}
-      <details>
-        <summary>Anleitung</summary>
-        <p>${escapeHtml(step.description)}</p>
-      </details>
-    </li>
-  `).join("");
-
-  return `
-    <section class="plan-block skill-block">
-      <h3>Skill-Training: ${escapeHtml(skill.name)} <span>${skillTime} Min.</span></h3>
-      <p class="skill-intro">${escapeHtml(skill.description)}</p>
-      ${renderImage(skill.image, "skill-image", skill.name)}
-      <ol class="skill-steps">${steps}</ol>
-    </section>
-  `;
 }
 
 function renderWarmup() {
@@ -89,7 +20,7 @@ function renderWarmup() {
   `;
 }
 
-/** Erzeugt das Plan-HTML ohne direkten DOM-Zugriff. */
+/** Komponiert die Plan-Ansicht aus den einzelnen Rendering-Bausteinen. */
 export function renderPlan(plan) {
   if (plan.error) return renderPlanError(plan.error);
 

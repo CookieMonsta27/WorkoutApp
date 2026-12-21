@@ -1,0 +1,52 @@
+/* Tabs für Formular und Trainingsplan. */
+.app-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  margin-top: 1rem;
+  padding: 0.35rem;
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  background: rgba(243, 246, 250, 0.96);
+  box-shadow: 0 4px 12px rgba(23, 37, 84, 0.06);
+}
+
+.tab-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.tab-button {
+  min-height: 3rem;
+  padding: 0.65rem 0.75rem;
+  border: 0;
+  border-radius: 0.65rem;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 800;
+  transition: background 150ms ease, color 150ms ease;
+}
+
+.tab-button:hover {
+  color: var(--accent-dark);
+}
+
+.tab-button[aria-selected="true"] {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 3px 10px rgba(37, 99, 235, 0.2);
+}
+
+.tab-button[aria-selected="true"]:hover {
+  color: #fff;
+}
+
+.tab-button:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.25);
+  outline-offset: 2px;
+}
+
+.tab-panel {
+  scroll-margin-top: 5rem;
+}

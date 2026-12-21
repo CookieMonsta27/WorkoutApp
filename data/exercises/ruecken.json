@@ -1,0 +1,116 @@
+[
+  {
+    "id": "klimmzuege",
+    "name": "Klimmzüge",
+    "region": "ruecken",
+    "equipment": [
+      "klimmzugstange"
+    ],
+    "type": "compound",
+    "sets": 4,
+    "reps": "5-10",
+    "description": "Obergriff, etwas breiter als schulterbreit. Schulterblätter nach unten ziehen, dann Kinn über die Stange ziehen. Kontrolliert absenken bis zu fast gestreckten Armen, kein Schwung.",
+    "image": ""
+  },
+  {
+    "id": "chin-ups",
+    "name": "Chin-Ups",
+    "region": "ruecken",
+    "equipment": [
+      "klimmzugstange"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "5-10",
+    "description": "Untergriff, schulterbreit. Brust zur Stange ziehen, Ellbogen nah am Körper. Beansprucht Rücken und Bizeps. Langsam absenken.",
+    "image": ""
+  },
+  {
+    "id": "kreuzheben",
+    "name": "Kreuzheben",
+    "region": "ruecken",
+    "equipment": [
+      "langhantel"
+    ],
+    "type": "compound",
+    "sets": 4,
+    "reps": "4-6",
+    "description": "Stange über der Fußmitte, Füße hüftbreit. Rücken gerade, Brust raus, Stange eng am Körper hochziehen, indem du Beine und Hüfte gleichzeitig streckst. Oben Gesäß anspannen, kontrolliert wieder ablegen.",
+    "image": ""
+  },
+  {
+    "id": "lh-rudern",
+    "name": "Langhantelrudern vorgebeugt",
+    "region": "ruecken",
+    "equipment": [
+      "langhantel"
+    ],
+    "type": "compound",
+    "sets": 4,
+    "reps": "6-10",
+    "description": "Oberkörper ca. 45° vorgebeugt, Rücken gerade, Knie leicht gebeugt. Stange zum Bauchnabel ziehen, Schulterblätter zusammenpressen, langsam absenken.",
+    "image": ""
+  },
+  {
+    "id": "kh-rudern",
+    "name": "Einarmiges Kurzhantelrudern",
+    "region": "ruecken",
+    "equipment": [
+      "kurzhanteln",
+      "bank"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "Eine Hand und ein Knie auf der Bank, Rücken parallel zum Boden. Hantel zur Hüfte ziehen, Ellbogen eng am Körper, oben kurz halten und kontrolliert absenken.",
+    "image": ""
+  },
+  {
+    "id": "latzug",
+    "name": "Latzug",
+    "region": "ruecken",
+    "equipment": [
+      "kabelzug"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "Breiter Obergriff, leicht zurückgelehnt. Stange zur oberen Brust ziehen, Ellbogen nach unten und hinten führen. Oben kontrolliert wieder strecken, ohne die Schultern hochzuziehen.",
+    "image": ""
+  },
+  {
+    "id": "kabelrudern",
+    "name": "Kabelrudern sitzend",
+    "region": "ruecken",
+    "equipment": [
+      "kabelzug"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "10-12",
+    "description": "Aufrecht sitzen, Griff zum Bauch ziehen, Schulterblätter zusammendrücken. Kurz halten, dann langsam nach vorn zurückgeben, ohne den Rücken zu runden.",
+    "image": ""
+  },
+  {
+    "id": "superman",
+    "name": "Superman-Hold",
+    "region": "ruecken",
+    "equipment": [],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "20-30 Sek.",
+    "description": "Bauchlage, Arme nach vorn gestreckt. Arme, Brust und Beine gleichzeitig vom Boden abheben, Blick zum Boden. Halten und dabei ruhig atmen.",
+    "image": ""
+  },
+  {
+    "id": "reverse-snow-angels",
+    "name": "Reverse Snow Angels",
+    "region": "ruecken",
+    "equipment": [],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "10-15",
+    "description": "Bauchlage, Brust leicht angehoben, Arme seitlich am Körper. Gestreckte Arme in einem Bogen über den Boden nach vorn über den Kopf führen und zurück. Schulterblätter bleiben aktiv.",
+    "image": ""
+  }
+]

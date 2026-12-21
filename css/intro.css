@@ -1,0 +1,25 @@
+/* Intro-Komponente. */
+.intro {
+  padding: 1.5rem;
+  border-radius: 1.25rem;
+  background: var(--ink);
+  color: #fff;
+  box-shadow: var(--shadow);
+}
+
+.intro .eyebrow {
+  color: #9db7ff;
+}
+
+.intro h2 {
+  max-width: 22ch;
+  margin-bottom: 0.65rem;
+  font-size: clamp(1.55rem, 5vw, 2.35rem);
+  line-height: 1.12;
+}
+
+.intro > p:last-child {
+  max-width: 58ch;
+  margin-bottom: 0;
+  color: #d5def5;
+}

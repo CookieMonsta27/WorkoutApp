@@ -1,0 +1,76 @@
+[
+  {
+    "id": "burpees",
+    "name": "Burpees",
+    "region": "ganzkoerper",
+    "equipment": [],
+    "type": "compound",
+    "sets": 3,
+    "reps": "10-15",
+    "description": "Aus dem Stand in die Hocke, Hände auf den Boden, Füße nach hinten in die Liegestützposition springen. Liegestütz, Füße zurück, explosiv hochspringen.",
+    "image": ""
+  },
+  {
+    "id": "bear-crawl",
+    "name": "Bear Crawl",
+    "region": "ganzkoerper",
+    "equipment": [],
+    "type": "compound",
+    "sets": 3,
+    "reps": "20 Meter",
+    "description": "Auf allen Vieren, Knie knapp über dem Boden. Gegengleich Hand und Fuß nach vorn setzen, Rücken flach, Hüfte tief.",
+    "image": ""
+  },
+  {
+    "id": "kb-swing",
+    "name": "Kettlebell Swing",
+    "region": "ganzkoerper",
+    "equipment": [
+      "kettlebell"
+    ],
+    "type": "compound",
+    "sets": 4,
+    "reps": "15-20",
+    "description": "Hüfte weit nach hinten schieben, die Kettlebell zwischen den Beinen durchschwingen und mit einer explosiven Hüftstreckung auf Brusthöhe schleudern. Kraft kommt aus der Hüfte, nicht aus den Armen.",
+    "image": ""
+  },
+  {
+    "id": "thruster",
+    "name": "Thruster mit Kurzhanteln",
+    "region": "ganzkoerper",
+    "equipment": [
+      "kurzhanteln"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "Hanteln auf den Schultern, tiefe Kniebeuge. Beim Aufstehen die Hanteln in einer fließenden Bewegung über den Kopf drücken. Hanteln wieder zur Schulter, nächste Wiederholung.",
+    "image": ""
+  },
+  {
+    "id": "farmers-walk",
+    "name": "Farmer's Walk",
+    "region": "ganzkoerper",
+    "equipment": [
+      "kurzhanteln"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "30-40 Meter",
+    "description": "In jeder Hand eine schwere Hantel, aufrecht und mit angespanntem Bauch gehen. Schultern unten, kleine kontrollierte Schritte. Trainiert Griffkraft und Rumpf.",
+    "image": ""
+  },
+  {
+    "id": "clean-press",
+    "name": "Clean and Press",
+    "region": "ganzkoerper",
+    "equipment": [
+      "langhantel"
+    ],
+    "type": "compound",
+    "sets": 4,
+    "reps": "5-6",
+    "description": "Stange vom Boden explosiv zu den Schultern ziehen und fangen, dann über den Kopf drücken. Zurück zum Boden ablegen. Technisch anspruchsvoll: erst mit leichtem Gewicht üben.",
+    "image": ""
+  }
+]

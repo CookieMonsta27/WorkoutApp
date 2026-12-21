@@ -3,6 +3,7 @@ import { createRandom } from "./utils.js";
 import { createShareUrl, hasShareParams, settingsFromUrl } from "./share.js";
 import { renderPlan, renderPlanError } from "./render.js";
 import { loadSettings, saveSettings } from "./storage.js";
+import { loadExercises, loadSkills } from "./data.js";
 import {
   queryFormAll,
   readForm,
@@ -11,6 +12,7 @@ import {
   syncRegionAll,
 } from "./form.js";
 import { setupServiceWorker } from "./service-worker.js";
+import { setupTabs } from "./tabs.js";
 
 const state = {
   exercises: [],
@@ -20,10 +22,22 @@ const state = {
 };
 const dom = {};
 
+function clearFormError() {
+  if (dom.formError) dom.formError.hidden = true;
+}
+
+function showFormError(message) {
+  if (!dom.formError) return;
+  dom.formError.textContent = message;
+  dom.formError.hidden = false;
+  dom.activateTab("create", { scroll: true });
+}
+
 function displayPlan(plan) {
   dom.planSection.hidden = false;
   dom.emptyState.hidden = true;
   dom.planContent.innerHTML = renderPlan(plan);
+  dom.activateTab("plan", { focus: true, scroll: true });
 }
 
 function showPlanError(message) {
@@ -31,6 +45,7 @@ function showPlanError(message) {
   dom.planSection.hidden = false;
   dom.emptyState.hidden = true;
   dom.planContent.innerHTML = renderPlanError(message);
+  dom.activateTab("plan", { focus: true, scroll: true });
 }
 
 function updateUrl(settings) {
@@ -45,21 +60,27 @@ function updateUrl(settings) {
 function generateFromForm(newSeed = false) {
   if (!state.exercises.length || !state.skills.length) return;
   const settings = readForm(dom, state);
+  clearFormError();
 
   if (!settings.regions.length) {
-    showPlanError("Bitte wähle mindestens eine Körperregion aus.");
+    showFormError("Bitte wähle mindestens eine Körperregion aus.");
     return;
   }
   if (settings.skillEnabled && !settings.skill) {
-    showPlanError("Bitte wähle einen Skill aus oder deaktiviere das Skill-Training.");
+    showFormError("Bitte wähle einen Skill aus oder deaktiviere das Skill-Training.");
     return;
   }
   if (newSeed || !settings.seed) {
     settings.seed = String(Math.floor(Math.random() * 1000000000));
   }
 
-  state.settings = settings;
   const plan = generatePlan(state.exercises, state.skills, settings, createRandom(settings.seed));
+  if (plan.error) {
+    showPlanError(plan.error);
+    return;
+  }
+
+  state.settings = settings;
   state.plan = plan;
   setFormSettings(dom, state, settings);
   saveSettings(settings);
@@ -91,17 +112,11 @@ async function shareCurrentPlan() {
   }
 }
 
-async function fetchJson(path) {
-  const response = await fetch(path);
-  if (!response.ok) throw new Error(`${path}: HTTP ${response.status}`);
-  return response.json();
-}
-
 async function loadData() {
   try {
     const [exercises, skills] = await Promise.all([
-      fetchJson("exercises.json"),
-      fetchJson("skills.json"),
+      loadExercises(),
+      loadSkills(),
     ]);
     state.exercises = exercises;
     state.skills = skills;
@@ -124,6 +139,7 @@ function bindEvents() {
   });
 
   dom.form.addEventListener("change", (event) => {
+    clearFormError();
     if (event.target.id === "region-all") {
       queryFormAll(dom, 'input[name="region"]').forEach((input) => {
         input.checked = event.target.checked;
@@ -150,6 +166,12 @@ function bindEvents() {
 export function init() {
   dom.form = document.getElementById("workout-form");
   if (!dom.form) return;
+  dom.createPanel = document.getElementById("create-panel");
+  dom.planPanel = document.getElementById("plan-panel");
+  dom.createTab = document.getElementById("create-tab");
+  dom.planTab = document.getElementById("plan-tab");
+  dom.tabList = document.getElementById("app-tablist");
+  dom.formError = document.getElementById("form-error");
   dom.planSection = document.getElementById("plan-section");
   dom.planContent = document.getElementById("plan-content");
   dom.emptyState = document.getElementById("empty-state");
@@ -162,6 +184,7 @@ export function init() {
   dom.updateBanner = document.getElementById("update-banner");
   dom.updateButton = document.getElementById("update-button");
   dom.waitingWorker = null;
+  dom.activateTab = setupTabs(dom);
 
   bindEvents();
   setupServiceWorker(dom);

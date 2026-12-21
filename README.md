@@ -4,10 +4,13 @@ Eine deutsche Trainingsplan-App aus reinem HTML, CSS und JavaScript. Keine Daten
 
 ## Dateistruktur
 
-- `app.js` ist nur der Startpunkt; die Logik liegt in `js/`.
-- `js/generator.js` enthält den Plan-Generator, `js/render.js` das HTML-Rendering.
-- `js/form.js`, `js/share.js`, `js/storage.js` und `js/service-worker.js` trennen die jeweiligen Aufgaben.
-- `style.css` enthält das Grundlayout; `css/` enthält Formular-, Plan- und Responsive-Styles.
+- `app.js` startet den Component-Loader; `index.html` ist nur die App-Shell.
+- `components/` enthält die statischen HTML-Bausteine wie Header, Tabs, Formular und Plan.
+- `js/components.js` lädt diese Bausteine; `js/components/` enthält die Rendering-Komponenten für Übungen und Skills.
+- `js/tabs.js` schaltet zwischen **Erstellen** und **Trainingsplan** um, inklusive Tastaturnavigation.
+- `exercises.json` ist ein Index; die Übungen liegen aufgeteilt nach Regionen in `data/exercises/`.
+- `js/data.js` lädt die Regionsdateien, `js/generator.js` erstellt den Plan und `js/render.js` komponiert die Plan-Ansicht.
+- `style.css` enthält das Grundlayout; `css/` enthält Header-, Intro-, UI-, Formular-, Plan- und Responsive-Styles.
 
 ## Lokal starten
 
@@ -22,12 +25,13 @@ Dann `index.html` über die angezeigte lokale Adresse öffnen. Ein Server ist n�
 ## Funktionen
 
 - Equipment-, Regions-, Zeit-, Partner- und Skill-Auswahl
+- Tabs für die Planungserstellung und den fertigen Trainingsplan
 - reproduzierbare Plans über einen Seed und teilbare URLs
 - Einstellungen im `localStorage`
 - aufklappbare Anleitungen und Satz-Häkchen
 - installierbare PWA mit Offline-Cache und Update-Hinweis
 
-Die Dateien `exercises.json` und `skills.json` sind die unveränderte Datenbasis aus dem Projektplan.
+Die Übungsinhalte stammen unverändert aus dem Projektplan, sind aber nach Körperregionen aufgeteilt. `skills.json` bleibt die unveränderte Skill-Datenbasis.
 
 ## Tests
 
@@ -45,4 +49,4 @@ node --test tests/app.test.js
 4. Nach dem Deployment die App über `https://<benutzername>.github.io/<repo>/` öffnen.
 5. Auf dem iPhone in Safari **Teilen → Zum Home-Bildschirm**, auf Android in Chrome **App installieren** wählen.
 
-Für Updates die Version in `sw.js` erhöhen (zum Beispiel `workout-cache-v2`) und die Änderungen pushen.
+Für Updates die Version in `sw.js` erhöhen (zum Beispiel `workout-cache-v6`) und die Änderungen pushen.

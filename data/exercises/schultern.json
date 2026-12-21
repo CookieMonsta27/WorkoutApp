@@ -1,0 +1,77 @@
+[
+  {
+    "id": "pike-pushups",
+    "name": "Pike-Liegestütze",
+    "region": "schultern",
+    "equipment": [],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "Hüfte hoch, Körper bildet ein umgekehrtes V, Hände schulterbreit. Kopf zwischen die Arme Richtung Boden senken und wieder hochdrücken. Gute Vorbereitung auf den Handstand.",
+    "image": ""
+  },
+  {
+    "id": "schulter-taps",
+    "name": "Schulter-Taps",
+    "region": "schultern",
+    "equipment": [],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "20 Taps",
+    "description": "Liegestützposition, Füße etwas breiter. Abwechselnd mit einer Hand die gegenüberliegende Schulter berühren, Hüfte bleibt ruhig und stabil.",
+    "image": ""
+  },
+  {
+    "id": "ohp",
+    "name": "Schulterdrücken mit der Langhantel",
+    "region": "schultern",
+    "equipment": [
+      "rack",
+      "langhantel"
+    ],
+    "type": "compound",
+    "sets": 4,
+    "reps": "6-8",
+    "description": "Stange auf Schulterhöhe, Ellbogen leicht vor der Stange. Gesäß und Bauch anspannen, Stange senkrecht über den Kopf drücken, oben Kopf leicht nach vorn schieben. Kontrolliert absenken.",
+    "image": ""
+  },
+  {
+    "id": "kh-schulterdruecken",
+    "name": "Kurzhantel-Schulterdrücken",
+    "region": "schultern",
+    "equipment": [
+      "kurzhanteln"
+    ],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "Aufrecht stehen oder sitzen, Hanteln auf Schulterhöhe. Nach oben drücken, bis die Arme fast gestreckt sind, dann langsam absenken. Rippen unten halten, kein Hohlkreuz.",
+    "image": ""
+  },
+  {
+    "id": "seitheben",
+    "name": "Seitheben",
+    "region": "schultern",
+    "equipment": [
+      "kurzhanteln"
+    ],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "12-15",
+    "description": "Leichte Hanteln seitlich halten, Ellbogen leicht gebeugt. Arme bis auf Schulterhöhe anheben, Daumen leicht nach unten. Langsam senken, kein Schwung.",
+    "image": ""
+  },
+  {
+    "id": "face-pulls",
+    "name": "Face Pulls",
+    "region": "schultern",
+    "equipment": [
+      "kabelzug"
+    ],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "12-15",
+    "description": "Seilzug auf Gesichtshöhe. Seil zum Gesicht ziehen, Ellbogen hoch und außen, Hände enden neben den Ohren. Kurz halten. Stärkt die hintere Schulter und die Haltung.",
+    "image": ""
+  }
+]

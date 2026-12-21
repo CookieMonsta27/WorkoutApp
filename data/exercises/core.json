@@ -1,0 +1,83 @@
+[
+  {
+    "id": "plank",
+    "name": "Unterarmstütz (Plank)",
+    "region": "core",
+    "equipment": [],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "30-60 Sek.",
+    "description": "Unterarme am Boden, Ellbogen unter den Schultern. Körper in einer Linie von Kopf bis Ferse, Bauch und Gesäß fest anspannen, nicht ins Hohlkreuz fallen.",
+    "image": ""
+  },
+  {
+    "id": "hollow-hold",
+    "name": "Hollow Hold",
+    "region": "core",
+    "equipment": [],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "20-40 Sek.",
+    "description": "Rückenlage, unteren Rücken in den Boden pressen. Schultern und gestreckte Beine anheben, Arme über den Kopf. Position halten. Zu schwer: Knie anwinkeln. Grundlage für viele Skills.",
+    "image": ""
+  },
+  {
+    "id": "dead-bug",
+    "name": "Dead Bug",
+    "region": "core",
+    "equipment": [],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "10 pro Seite",
+    "description": "Rückenlage, Arme nach oben, Knie im 90°-Winkel. Gegenüberliegenden Arm und Bein langsam strecken, ohne dass sich der untere Rücken vom Boden löst, dann wechseln.",
+    "image": ""
+  },
+  {
+    "id": "russian-twist",
+    "name": "Russian Twist",
+    "region": "core",
+    "equipment": [],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "20 Wiederholungen",
+    "description": "Sitzend leicht zurücklehnen, Füße angehoben. Oberkörper abwechselnd nach links und rechts drehen, Hände vor der Brust. Mit einer Hantel steigerbar.",
+    "image": ""
+  },
+  {
+    "id": "mountain-climbers",
+    "name": "Mountain Climbers",
+    "region": "core",
+    "equipment": [],
+    "type": "compound",
+    "sets": 3,
+    "reps": "30 Sek.",
+    "description": "Liegestützposition, abwechselnd schnell die Knie zur Brust ziehen. Hüfte bleibt tief, Schultern über den Händen.",
+    "image": ""
+  },
+  {
+    "id": "haengendes-beinheben",
+    "name": "Hängendes Beinheben",
+    "region": "core",
+    "equipment": [
+      "klimmzugstange"
+    ],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "An der Stange hängen, ohne zu schwingen. Beine gestreckt oder gebeugt bis auf Hüfthöhe oder höher anheben, Becken leicht einrollen. Langsam wieder absenken.",
+    "image": ""
+  },
+  {
+    "id": "kabel-crunch",
+    "name": "Kabel-Crunch",
+    "region": "core",
+    "equipment": [
+      "kabelzug"
+    ],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "12-15",
+    "description": "Kniend, Seil neben dem Kopf halten. Oberkörper einrollen und die Ellbogen Richtung Knie ziehen, Bauch fest anspannen. Langsam zurück, Hüfte bleibt ruhig.",
+    "image": ""
+  }
+]

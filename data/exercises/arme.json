@@ -1,0 +1,90 @@
+[
+  {
+    "id": "enge-liegestuetze",
+    "name": "Enge Liegestütze",
+    "region": "arme",
+    "equipment": [],
+    "type": "compound",
+    "sets": 3,
+    "reps": "8-15",
+    "description": "Hände unter der Brust eng zusammen, Ellbogen schleifen am Körper entlang nach hinten. Körper bleibt gerade. Trainiert vor allem den Trizeps.",
+    "image": ""
+  },
+  {
+    "id": "trizeps-dips-stuhl",
+    "name": "Trizeps-Dips an Stuhl oder Bank",
+    "region": "arme",
+    "equipment": [],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "10-15",
+    "description": "Hände hinter dir auf einer stabilen Kante, Beine gestreckt oder gebeugt. Ellbogen nach hinten beugen und den Körper absenken, dann hochdrücken. Schultern nicht nach vorn hängen lassen.",
+    "image": ""
+  },
+  {
+    "id": "kh-curls",
+    "name": "Kurzhantel-Curls",
+    "region": "arme",
+    "equipment": [
+      "kurzhanteln"
+    ],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "10-12",
+    "description": "Ellbogen am Körper fixiert, Hanteln mit nach oben gedrehten Handflächen zur Schulter curlen. Oben kurz anspannen, langsam absenken, kein Schwung aus dem Rücken.",
+    "image": ""
+  },
+  {
+    "id": "hammer-curls",
+    "name": "Hammer-Curls",
+    "region": "arme",
+    "equipment": [
+      "kurzhanteln"
+    ],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "10-12",
+    "description": "Neutraler Griff, Handflächen zeigen zueinander. Hanteln zur Schulter curlen, Ellbogen bleiben am Körper. Trainiert Bizeps und Unterarme.",
+    "image": ""
+  },
+  {
+    "id": "lh-curls",
+    "name": "Langhantel-Curls",
+    "region": "arme",
+    "equipment": [
+      "langhantel"
+    ],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "Stange im Untergriff, schulterbreit. Ellbogen am Körper, Stange zur Brust curlen und langsam wieder absenken. Oberkörper bleibt aufrecht.",
+    "image": ""
+  },
+  {
+    "id": "trizepsdruecken",
+    "name": "Trizepsdrücken am Kabelzug",
+    "region": "arme",
+    "equipment": [
+      "kabelzug"
+    ],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "10-15",
+    "description": "Seil oder Stange hoch eingehängt, Ellbogen fest am Körper. Arme nach unten durchstrecken, kurz anspannen, langsam zurückführen.",
+    "image": ""
+  },
+  {
+    "id": "skullcrushers",
+    "name": "Skullcrushers",
+    "region": "arme",
+    "equipment": [
+      "langhantel",
+      "bank"
+    ],
+    "type": "isolation",
+    "sets": 3,
+    "reps": "8-12",
+    "description": "Flach auf der Bank, Stange mit gestreckten Armen über der Brust. Nur die Ellbogen beugen und die Stange Richtung Stirn senken, dann wieder strecken. Ellbogen bleiben eng.",
+    "image": ""
+  }
+]
